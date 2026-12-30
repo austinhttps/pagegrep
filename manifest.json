@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "pagegrep",
+  "version": "1.0",
+  "description": "Malicious Chrome extension that scans the contents of every page and sends it to a logging system.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
